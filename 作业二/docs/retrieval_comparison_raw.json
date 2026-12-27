@@ -1,0 +1,876 @@
+{
+  "minilm": {
+    "stats": {
+      "dense": {
+        "en1": 4,
+        "en5": 5,
+        "zh1": 3,
+        "zh5": 6
+      },
+      "hybrid_a0.5": {
+        "en1": 4,
+        "en5": 6,
+        "zh1": 3,
+        "zh5": 5
+      },
+      "hybrid_a0.65": {
+        "en1": 4,
+        "en5": 6,
+        "zh1": 3,
+        "zh5": 6
+      },
+      "hybrid_a0.8": {
+        "en1": 4,
+        "en5": 5,
+        "zh1": 3,
+        "zh5": 6
+      },
+      "bm25": {
+        "en1": 2,
+        "en5": 5,
+        "zh1": 0,
+        "zh5": 0
+      }
+    },
+    "cls": [
+      23,
+      24,
+      [
+        [
+          "1803.10122",
+          "RL",
+          "Embodied"
+        ]
+      ]
+    ],
+    "per_q": {
+      "What is the core architecture of the Transformer?": {
+        "dense": {
+          "top1": "2212.09748",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": true
+        }
+      },
+      "How does denoising diffusion probabilistic modeling generate data?": {
+        "dense": {
+          "top1": "2010.02502",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2010.02502",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2010.02502",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2010.02502",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2209.03003",
+          "hit1": false,
+          "hit5": true
+        }
+      },
+      "Vision-Language-Action models for robotic control": {
+        "dense": {
+          "top1": "2406.09246",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2506.09985",
+          "hit1": false,
+          "hit5": true
+        }
+      },
+      "Dense passage retrieval for open-domain question answering": {
+        "dense": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        }
+      },
+      "Proximal policy optimization and actor-critic reinforcement learning": {
+        "dense": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        }
+      },
+      "Contrastive language-image pre-training zero-shot image recognition": {
+        "dense": {
+          "top1": "2311.06242",
+          "hit1": false,
+          "hit5": false
+        },
+        "hybrid_a0.5": {
+          "top1": "2301.12597",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2311.06242",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2311.06242",
+          "hit1": false,
+          "hit5": false
+        },
+        "bm25": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "Transformer 的核心架构是什么？": {
+        "dense": {
+          "top1": "2212.09748",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2010.11929",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2010.11929",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2010.11929",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "图像生成中的扩散模型原理是什么": {
+        "dense": {
+          "top1": "2112.10752",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2112.10752",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2112.10752",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2112.10752",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "如何用强化学习进行策略优化与控制？": {
+        "dense": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "视觉语言模型如何将图像和文本对齐？": {
+        "dense": {
+          "top1": "2204.14198",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2204.14198",
+          "hit1": false,
+          "hit5": false
+        },
+        "hybrid_a0.65": {
+          "top1": "2204.14198",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2204.14198",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2606.19348",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "大语言模型的指令微调和视觉问答能力": {
+        "dense": {
+          "top1": "2112.10752",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2112.10752",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2112.10752",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2112.10752",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2606.19348",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "面向机器人操作的视觉语言动作模型": {
+        "dense": {
+          "top1": "2406.09246",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2406.09246",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.65": {
+          "top1": "2406.09246",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2406.09246",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      }
+    }
+  },
+  "e5": {
+    "stats": {
+      "dense": {
+        "en1": 5,
+        "en5": 6,
+        "zh1": 3,
+        "zh5": 6
+      },
+      "hybrid_a0.4": {
+        "en1": 5,
+        "en5": 6,
+        "zh1": 0,
+        "zh5": 6
+      },
+      "hybrid_a0.5": {
+        "en1": 5,
+        "en5": 6,
+        "zh1": 2,
+        "zh5": 6
+      },
+      "hybrid_a0.6": {
+        "en1": 5,
+        "en5": 6,
+        "zh1": 3,
+        "zh5": 6
+      },
+      "hybrid_a0.7": {
+        "en1": 5,
+        "en5": 6,
+        "zh1": 3,
+        "zh5": 6
+      },
+      "hybrid_a0.8": {
+        "en1": 5,
+        "en5": 6,
+        "zh1": 3,
+        "zh5": 6
+      },
+      "bm25": {
+        "en1": 2,
+        "en5": 5,
+        "zh1": 0,
+        "zh5": 0
+      }
+    },
+    "cls": [
+      23,
+      24,
+      [
+        [
+          "1803.10122",
+          "RL",
+          "Embodied"
+        ]
+      ]
+    ],
+    "per_q": {
+      "What is the core architecture of the Transformer?": {
+        "dense": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": true
+        }
+      },
+      "How does denoising diffusion probabilistic modeling generate data?": {
+        "dense": {
+          "top1": "2006.11239",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2006.11239",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2006.11239",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2006.11239",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2006.11239",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2006.11239",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2209.03003",
+          "hit1": false,
+          "hit5": true
+        }
+      },
+      "Vision-Language-Action models for robotic control": {
+        "dense": {
+          "top1": "2406.09246",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2307.15818",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2506.09985",
+          "hit1": false,
+          "hit5": true
+        }
+      },
+      "Dense passage retrieval for open-domain question answering": {
+        "dense": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2004.04906",
+          "hit1": true,
+          "hit5": true
+        }
+      },
+      "Proximal policy optimization and actor-critic reinforcement learning": {
+        "dense": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "1707.06347",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "1707.06347",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        }
+      },
+      "Contrastive language-image pre-training zero-shot image recognition": {
+        "dense": {
+          "top1": "2311.06242",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2311.06242",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2303.15343",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "Transformer 的核心架构是什么？": {
+        "dense": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2603.14482",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2603.14482",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "1706.03762",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "图像生成中的扩散模型原理是什么": {
+        "dense": {
+          "top1": "2607.19064",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2607.19064",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2607.19064",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "如何用强化学习进行策略优化与控制？": {
+        "dense": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "1801.01290",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "视觉语言模型如何将图像和文本对齐？": {
+        "dense": {
+          "top1": "2508.10104",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2606.19348",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2606.19348",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2606.19348",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2508.10104",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2508.10104",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2606.19348",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "大语言模型的指令微调和视觉问答能力": {
+        "dense": {
+          "top1": "2511.21631",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2511.21631",
+          "hit1": false,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2606.19348",
+          "hit1": false,
+          "hit5": false
+        }
+      },
+      "面向机器人操作的视觉语言动作模型": {
+        "dense": {
+          "top1": "2410.24164",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.4": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": true
+        },
+        "hybrid_a0.5": {
+          "top1": "2410.24164",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.6": {
+          "top1": "2410.24164",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.7": {
+          "top1": "2410.24164",
+          "hit1": true,
+          "hit5": true
+        },
+        "hybrid_a0.8": {
+          "top1": "2410.24164",
+          "hit1": true,
+          "hit5": true
+        },
+        "bm25": {
+          "top1": "2501.12948",
+          "hit1": false,
+          "hit5": false
+        }
+      }
+    }
+  }
+}

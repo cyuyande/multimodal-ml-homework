@@ -1,0 +1,22 @@
+# Python bytecode / environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local datasets, vector DB and model caches (not committed)
+data/
+chroma_db/
+models/
+*.sqlite3
+
+# Generated intermediate DOCX (PDF report itself IS committed)
+作业二/docs/demo_report.docx
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

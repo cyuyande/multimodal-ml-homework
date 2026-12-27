@@ -1,0 +1,69 @@
+$ python main.py organize_papers data/demo_messy --topics CV,NLP,Multimodal,Generative,RL,Embodied
+[organize_papers] Root directory : data/demo_messy
+[organize_papers] Candidate topics: CV, NLP, Multimodal, Generative, RL, Embodied
+[organize_papers] Found 24 PDFs total -> 24 to classify, 0 already inside topic folders (skipped).
+  [01/24] paper_01.pdf                                         -> Generative   ( 62.0%) [Moved] Generative/paper_01.pdf
+  [02/24] paper_02.pdf                                         -> NLP          ( 73.5%) [Moved] NLP/paper_02.pdf
+  [03/24] paper_03.pdf                                         -> RL           ( 90.2%) [Moved] RL/paper_03.pdf
+  [04/24] paper_04.pdf                                         -> Embodied     ( 55.6%) [Moved] Embodied/paper_04.pdf
+  [05/24] paper_05.pdf                                         -> Generative   ( 53.6%) [Moved] Generative/paper_05.pdf
+  [06/24] paper_06.pdf                                         -> Multimodal   ( 78.0%) [Moved] Multimodal/paper_06.pdf
+  [07/24] paper_07.pdf                                         -> RL           ( 87.9%) [Moved] RL/paper_07.pdf
+  [08/24] paper_08.pdf                                         -> Multimodal   ( 66.6%) [Moved] Multimodal/paper_08.pdf
+  [09/24] paper_09.pdf                                         -> Generative   ( 77.4%) [Moved] Generative/paper_09.pdf
+  [10/24] paper_10.pdf                                         -> RL           ( 75.7%) [Moved] RL/paper_10.pdf
+  [11/24] paper_11.pdf                                         -> CV           ( 53.1%) [Moved] CV/paper_11.pdf
+  [12/24] paper_12.pdf                                         -> Generative   ( 66.5%) [Moved] Generative/paper_12.pdf
+  [13/24] paper_13.pdf                                         -> Embodied     ( 42.5%) [Moved] Embodied/paper_13.pdf
+  [14/24] paper_14.pdf                                         -> NLP          ( 76.5%) [Moved] NLP/paper_14.pdf
+  [15/24] paper_15.pdf                                         -> Multimodal   ( 77.1%) [Moved] Multimodal/paper_15.pdf
+  [16/24] paper_16.pdf                                         -> CV           ( 84.2%) [Moved] CV/paper_16.pdf
+  [17/24] paper_17.pdf                                         -> Embodied     ( 69.5%) [Moved] Embodied/paper_17.pdf
+  [18/24] paper_18.pdf                                         -> NLP          ( 82.9%) [Moved] NLP/paper_18.pdf
+  [19/24] paper_19.pdf                                         -> Embodied     ( 29.2%) [Moved] Embodied/paper_19.pdf
+  [20/24] paper_20.pdf                                         -> NLP          ( 64.2%) [Moved] NLP/paper_20.pdf
+  [21/24] paper_21.pdf                                         -> Multimodal   ( 60.3%) [Moved] Multimodal/paper_21.pdf
+  [22/24] paper_22.pdf                                         -> CV           ( 60.9%) [Moved] CV/paper_22.pdf
+  [23/24] paper_23.pdf                                         -> CV           ( 68.4%) [Moved] CV/paper_23.pdf
+  [24/24] paper_24.pdf                                         -> Embodied     ( 44.5%) [Moved] Embodied/paper_24.pdf
+
+[organize_papers] Summary:
+  CV                  : 4 file(s)
+  NLP                 : 4 file(s)
+  Multimodal          : 4 file(s)
+  Generative          : 4 file(s)
+  RL                  : 3 file(s)
+  Embodied            : 5 file(s)
+
+Organized directory structure:
+  data/demo_messy/
+  ├── CV/ (4 PDFs)
+  │   ├── paper_11.pdf
+  │   ├── paper_16.pdf
+  │   ├── paper_22.pdf
+  │   └── paper_23.pdf
+  ├── Embodied/ (5 PDFs)
+  │   ├── paper_04.pdf
+  │   ├── paper_13.pdf
+  │   ├── paper_17.pdf
+  │   ├── paper_19.pdf
+  │   └── paper_24.pdf
+  ├── Generative/ (4 PDFs)
+  │   ├── paper_01.pdf
+  │   ├── paper_05.pdf
+  │   ├── paper_09.pdf
+  │   └── paper_12.pdf
+  ├── Multimodal/ (4 PDFs)
+  │   ├── paper_06.pdf
+  │   ├── paper_08.pdf
+  │   ├── paper_15.pdf
+  │   └── paper_21.pdf
+  ├── NLP/ (4 PDFs)
+  │   ├── paper_02.pdf
+  │   ├── paper_14.pdf
+  │   ├── paper_18.pdf
+  │   └── paper_20.pdf
+  └── RL/ (3 PDFs)
+      ├── paper_03.pdf
+      ├── paper_07.pdf
+      └── paper_10.pdf

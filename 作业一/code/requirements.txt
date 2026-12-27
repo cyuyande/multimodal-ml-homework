@@ -1,0 +1,6 @@
+torch>=1.13
+torchvision>=0.14
+transformers>=4.30
+pillow>=9.0
+numpy>=1.23
+matplotlib>=3.6

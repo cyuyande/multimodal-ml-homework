@@ -1,0 +1,23 @@
+$ python main.py add_paper data/demo_inbox/incoming_01.pdf --topics CV,NLP,RL,Generative
+[add_paper] Analyzing: incoming_01.pdf
+  Title: Proximal Policy Optimization Algorithms
+  Candidate topics (4):
+    - CV                       confidence=  0.83%
+    - NLP                      confidence=  0.77%
+    - RL                       confidence= 90.29% <-- BEST
+    - Generative               confidence=  8.11%
+  Moved to: data/demo_inbox/RL/incoming_01.pdf
+  Indexed in vector DB (82 chunks).
+$ python main.py add_paper data/demo_inbox/incoming_02.pdf --topics CV,NLP,RL,Generative
+[add_paper] Analyzing: incoming_02.pdf
+  Title: Denoising Diffusion Probabilistic Models
+  Candidate topics (4):
+    - CV                       confidence= 11.21%
+    - NLP                      confidence=  3.56%
+    - RL                       confidence=  4.06%
+    - Generative               confidence= 81.17% <-- BEST
+  Moved to: data/demo_inbox/Generative/incoming_02.pdf
+  Indexed in vector DB (177 chunks).
+$ find data/demo_inbox -type f | sort
+data/demo_inbox/Generative/incoming_02.pdf
+data/demo_inbox/RL/incoming_01.pdf

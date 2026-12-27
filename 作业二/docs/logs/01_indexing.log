@@ -1,0 +1,24 @@
+$ python main.py index_papers data/papers_raw
+[index_papers] Scanning data/papers_raw -> found 50 PDF file(s).
+  [10/50] Indexed DeepSeek-V4_Towards_Highly_Efficient_Million-Token_Context_Intelligence_2606.19348.pdf (300 chunks)
+  [20/50] Indexed GPT-4_Technical_Report_2303.08774.pdf (300 chunks)
+  [30/50] Indexed Proximal_Policy_Optimization_Algorithms_1707.06347.pdf (82 chunks)
+  [40/50] Indexed SigLIP_2_Multilingual_Vision-Language_Encoders_with_Improved_Semantic_Un_2502.14786.pdf (195 chunks)
+  [50/50] Indexed π₀_A_Vision-Language-Action_Flow_Model_for_General_Robot_Control_2410.24164.pdf (260 chunks)
+[index_papers] Done: newly indexed=50, path-updated=0, already-indexed skipped=0, stale chunks removed=0.
+[index_papers] Library totals: 50 paper files, 11499 text chunks in vector DB (data/chroma_db).
+$ python main.py index_images data/images_coco128
+[index_images] Scanning data/images_coco128 -> found 128 image file(s).
+[index_images] 0 already indexed (cached), 128 new images to encode.
+  Encoded 32/128 new images...
+  Encoded 64/128 new images...
+  Encoded 96/128 new images...
+  Encoded 128/128 new images...
+[index_images] Done. Total images in vector DB: 128 (data/chroma_db).
+$ python main.py stats
+{
+  "paper_files": 50,
+  "paper_chunks": 11499,
+  "image_files": 128,
+  "db_dir": "data/chroma_db"
+}

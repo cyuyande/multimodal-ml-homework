@@ -1,0 +1,122 @@
+[
+  {
+    "filename": "paper_01.pdf",
+    "arxiv_id": "2112.10752",
+    "ground_truth_topic": "Generative"
+  },
+  {
+    "filename": "paper_02.pdf",
+    "arxiv_id": "2005.14165",
+    "ground_truth_topic": "NLP"
+  },
+  {
+    "filename": "paper_03.pdf",
+    "arxiv_id": "1801.01290",
+    "ground_truth_topic": "RL"
+  },
+  {
+    "filename": "paper_04.pdf",
+    "arxiv_id": "2605.30280",
+    "ground_truth_topic": "Embodied"
+  },
+  {
+    "filename": "paper_05.pdf",
+    "arxiv_id": "1406.2661",
+    "ground_truth_topic": "Generative"
+  },
+  {
+    "filename": "paper_06.pdf",
+    "arxiv_id": "2301.12597",
+    "ground_truth_topic": "Multimodal"
+  },
+  {
+    "filename": "paper_07.pdf",
+    "arxiv_id": "1707.06347",
+    "ground_truth_topic": "RL"
+  },
+  {
+    "filename": "paper_08.pdf",
+    "arxiv_id": "2304.08485",
+    "ground_truth_topic": "Multimodal"
+  },
+  {
+    "filename": "paper_09.pdf",
+    "arxiv_id": "2006.11239",
+    "ground_truth_topic": "Generative"
+  },
+  {
+    "filename": "paper_10.pdf",
+    "arxiv_id": "1312.5602",
+    "ground_truth_topic": "RL"
+  },
+  {
+    "filename": "paper_11.pdf",
+    "arxiv_id": "2010.11929",
+    "ground_truth_topic": "CV"
+  },
+  {
+    "filename": "paper_12.pdf",
+    "arxiv_id": "1312.6114",
+    "ground_truth_topic": "Generative"
+  },
+  {
+    "filename": "paper_13.pdf",
+    "arxiv_id": "2406.09246",
+    "ground_truth_topic": "Embodied"
+  },
+  {
+    "filename": "paper_14.pdf",
+    "arxiv_id": "1908.10084",
+    "ground_truth_topic": "NLP"
+  },
+  {
+    "filename": "paper_15.pdf",
+    "arxiv_id": "2201.12086",
+    "ground_truth_topic": "Multimodal"
+  },
+  {
+    "filename": "paper_16.pdf",
+    "arxiv_id": "1506.02640",
+    "ground_truth_topic": "CV"
+  },
+  {
+    "filename": "paper_17.pdf",
+    "arxiv_id": "2410.24164",
+    "ground_truth_topic": "Embodied"
+  },
+  {
+    "filename": "paper_18.pdf",
+    "arxiv_id": "1810.04805",
+    "ground_truth_topic": "NLP"
+  },
+  {
+    "filename": "paper_19.pdf",
+    "arxiv_id": "1803.10122",
+    "ground_truth_topic": "RL"
+  },
+  {
+    "filename": "paper_20.pdf",
+    "arxiv_id": "2005.11401",
+    "ground_truth_topic": "NLP"
+  },
+  {
+    "filename": "paper_21.pdf",
+    "arxiv_id": "2103.00020",
+    "ground_truth_topic": "Multimodal"
+  },
+  {
+    "filename": "paper_22.pdf",
+    "arxiv_id": "1512.03385",
+    "ground_truth_topic": "CV"
+  },
+  {
+    "filename": "paper_23.pdf",
+    "arxiv_id": "1703.06870",
+    "ground_truth_topic": "CV"
+  },
+  {
+    "filename": "paper_24.pdf",
+    "arxiv_id": "2307.15818",
+    "ground_truth_topic": "Embodied"
+  }
+]

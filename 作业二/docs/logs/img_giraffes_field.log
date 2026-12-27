@@ -1,0 +1,7 @@
+$ python main.py search_image giraffes standing in a field --top-k 4 --save-grid docs/figures/img_search_giraffes_field.png
+Image query: "giraffes standing in a field"  (indexed images: 128, top-4)
+  [1] similarity=0.2896  data/images_coco128/000000000025.jpg
+  [2] similarity=0.2812  data/images_coco128/000000000072.jpg
+  [3] similarity=0.2631  data/images_coco128/000000000144.jpg
+  [4] similarity=0.2542  data/images_coco128/000000000154.jpg
+[search_image] Saved result grid image to: docs/figures/img_search_giraffes_field.png

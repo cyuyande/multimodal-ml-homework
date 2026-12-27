@@ -1,0 +1,2275 @@
+{
+  "text_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "hybrid_alpha": 0.7,
+  "num_indexed_papers": 50,
+  "num_indexed_chunks": 11499,
+  "classification_24": {
+    "correct": 23,
+    "total": 24,
+    "accuracy": 0.9583,
+    "topics": [
+      "CV",
+      "NLP",
+      "Multimodal",
+      "Generative",
+      "RL",
+      "Embodied"
+    ],
+    "confusion_matrix": {
+      "CV": {
+        "CV": 4,
+        "NLP": 0,
+        "Multimodal": 0,
+        "Generative": 0,
+        "RL": 0,
+        "Embodied": 0
+      },
+      "NLP": {
+        "CV": 0,
+        "NLP": 4,
+        "Multimodal": 0,
+        "Generative": 0,
+        "RL": 0,
+        "Embodied": 0
+      },
+      "Multimodal": {
+        "CV": 0,
+        "NLP": 0,
+        "Multimodal": 4,
+        "Generative": 0,
+        "RL": 0,
+        "Embodied": 0
+      },
+      "Generative": {
+        "CV": 0,
+        "NLP": 0,
+        "Multimodal": 0,
+        "Generative": 4,
+        "RL": 0,
+        "Embodied": 0
+      },
+      "RL": {
+        "CV": 0,
+        "NLP": 0,
+        "Multimodal": 0,
+        "Generative": 0,
+        "RL": 3,
+        "Embodied": 1
+      },
+      "Embodied": {
+        "CV": 0,
+        "NLP": 0,
+        "Multimodal": 0,
+        "Generative": 0,
+        "RL": 0,
+        "Embodied": 4
+      }
+    },
+    "details": [
+      {
+        "arxiv_id": "2010.11929",
+        "file": "An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Scal_2010.11929.pdf",
+        "gold": "CV",
+        "pred": "CV",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1312.6114",
+        "file": "Auto-Encoding_Variational_Bayes_1312.6114.pdf",
+        "gold": "Generative",
+        "pred": "Generative",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1810.04805",
+        "file": "BERT_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Unders_1810.04805.pdf",
+        "gold": "NLP",
+        "pred": "NLP",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2301.12597",
+        "file": "BLIP-2_Bootstrapping_Language-Image_Pre-training_with_Frozen_Image_Encod_2301.12597.pdf",
+        "gold": "Multimodal",
+        "pred": "Multimodal",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2201.12086",
+        "file": "BLIP_Bootstrapping_Language-Image_Pre-training_for_Unified_Vision-Langua_2201.12086.pdf",
+        "gold": "Multimodal",
+        "pred": "Multimodal",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1512.03385",
+        "file": "Deep_Residual_Learning_for_Image_Recognition_1512.03385.pdf",
+        "gold": "CV",
+        "pred": "CV",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2006.11239",
+        "file": "Denoising_Diffusion_Probabilistic_Models_2006.11239.pdf",
+        "gold": "Generative",
+        "pred": "Generative",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1406.2661",
+        "file": "Generative_Adversarial_Networks_1406.2661.pdf",
+        "gold": "Generative",
+        "pred": "Generative",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2112.10752",
+        "file": "High-Resolution_Image_Synthesis_with_Latent_Diffusion_Models_2112.10752.pdf",
+        "gold": "Generative",
+        "pred": "Generative",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2005.14165",
+        "file": "Language_Models_are_Few-Shot_Learners_2005.14165.pdf",
+        "gold": "NLP",
+        "pred": "NLP",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2103.00020",
+        "file": "Learning_Transferable_Visual_Models_From_Natural_Language_Supervision_2103.00020.pdf",
+        "gold": "Multimodal",
+        "pred": "Multimodal",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1703.06870",
+        "file": "Mask_R-CNN_1703.06870.pdf",
+        "gold": "CV",
+        "pred": "CV",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2406.09246",
+        "file": "OpenVLA_An_Open-Source_Vision-Language-Action_Model_2406.09246.pdf",
+        "gold": "Embodied",
+        "pred": "Embodied",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1312.5602",
+        "file": "Playing_Atari_with_Deep_Reinforcement_Learning_1312.5602.pdf",
+        "gold": "RL",
+        "pred": "RL",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1707.06347",
+        "file": "Proximal_Policy_Optimization_Algorithms_1707.06347.pdf",
+        "gold": "RL",
+        "pred": "RL",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2605.30280",
+        "file": "Qwen-VLA_Unifying_Vision-Language-Action_Modeling_across_Tasks_Environme_2605.30280.pdf",
+        "gold": "Embodied",
+        "pred": "Embodied",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2307.15818",
+        "file": "RT-2_Vision-Language-Action_Models_Transfer_Web_Knowledge_to_Robotic_Con_2307.15818.pdf",
+        "gold": "Embodied",
+        "pred": "Embodied",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2005.11401",
+        "file": "Retrieval-Augmented_Generation_for_Knowledge-Intensive_NLP_Tasks_2005.11401.pdf",
+        "gold": "NLP",
+        "pred": "NLP",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1908.10084",
+        "file": "Sentence-BERT_Sentence_Embeddings_using_Siamese_BERT-Networks_1908.10084.pdf",
+        "gold": "NLP",
+        "pred": "NLP",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1801.01290",
+        "file": "Soft_Actor-Critic_Off-Policy_Maximum_Entropy_Deep_Reinforcement_Learning_1801.01290.pdf",
+        "gold": "RL",
+        "pred": "RL",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2304.08485",
+        "file": "Visual_Instruction_Tuning_2304.08485.pdf",
+        "gold": "Multimodal",
+        "pred": "Multimodal",
+        "ok": true
+      },
+      {
+        "arxiv_id": "1803.10122",
+        "file": "World_Models_1803.10122.pdf",
+        "gold": "RL",
+        "pred": "Embodied",
+        "ok": false
+      },
+      {
+        "arxiv_id": "1506.02640",
+        "file": "You_Only_Look_Once_Unified_Real-Time_Object_Detection_1506.02640.pdf",
+        "gold": "CV",
+        "pred": "CV",
+        "ok": true
+      },
+      {
+        "arxiv_id": "2410.24164",
+        "file": "π₀_A_Vision-Language-Action_Flow_Model_for_General_Robot_Control_2410.24164.pdf",
+        "gold": "Embodied",
+        "pred": "Embodied",
+        "ok": true
+      }
+    ]
+  },
+  "retrieval_modes": {
+    "dense": {
+      "top1_hits": 13,
+      "top5_hits": 20,
+      "total": 20,
+      "top1_accuracy": 0.65,
+      "top5_hit_rate": 1.0,
+      "en": {
+        "n": 10,
+        "top1_hits": 6,
+        "top5_hits": 10
+      },
+      "zh": {
+        "n": 10,
+        "top1_hits": 7,
+        "top5_hits": 10
+      },
+      "queries": [
+        {
+          "query": "What is the core architecture of the Transformer?",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1706.03762"
+          ],
+          "top5_arxiv_ids": [
+            "2212.09748",
+            "1810.04805",
+            "2010.11929",
+            "1706.03762",
+            "2603.14482"
+          ],
+          "top5_titles": [
+            "Scalable Diffusion Models with Transformers",
+            "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+            "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+            "Attention Is All You Need",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning"
+          ],
+          "best_pages": [
+            2,
+            3,
+            3,
+            2,
+            24
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "How does denoising diffusion probabilistic modeling generate data?",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2006.11239",
+            "2010.02502",
+            "2112.10752"
+          ],
+          "top5_arxiv_ids": [
+            "2010.02502",
+            "2112.10752",
+            "2006.11239",
+            "2209.03003",
+            "2210.02747"
+          ],
+          "top5_titles": [
+            "DENOISING DIFFUSION IMPLICIT MODELS",
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Denoising Diffusion Probabilistic Models",
+            "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+            "FLOW MATCHING FOR GENERATIVE MODELING"
+          ],
+          "best_pages": [
+            5,
+            18,
+            1,
+            33,
+            5
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Vision-Language-Action models for robotic control",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2307.15818",
+            "2406.09246",
+            "2410.24164",
+            "2605.30280"
+          ],
+          "top5_arxiv_ids": [
+            "2406.09246",
+            "2307.15818",
+            "2605.30280",
+            "2410.24164",
+            "2506.09985"
+          ],
+          "top5_titles": [
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+          ],
+          "best_pages": [
+            17,
+            3,
+            14,
+            13,
+            22
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Dense passage retrieval for open-domain question answering",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2004.04906",
+            "2005.11401"
+          ],
+          "top5_arxiv_ids": [
+            "2004.04906",
+            "2005.11401",
+            "2505.09388",
+            "2103.00020",
+            "2501.12948"
+          ],
+          "top5_titles": [
+            "Dense Passage Retrieval for Open-Domain Question Answering",
+            "Knowledge-Intensive NLP Tasks",
+            "Qwen3 Technical Report",
+            "Learning Transferable Visual Models From Natural Language Supervision",
+            "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+          ],
+          "best_pages": [
+            1,
+            8,
+            10,
+            26,
+            33
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Proximal policy optimization and actor-critic reinforcement learning",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1707.06347",
+            "1801.01290",
+            "1312.5602"
+          ],
+          "top5_arxiv_ids": [
+            "1801.01290",
+            "2501.12948",
+            "1707.06347",
+            "2606.19348",
+            "2605.30280"
+          ],
+          "top5_titles": [
+            "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+            "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+            "Proximal Policy Optimization Algorithms",
+            "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"
+          ],
+          "best_pages": [
+            2,
+            2,
+            1,
+            5,
+            14
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Contrastive language-image pre-training zero-shot image recognition",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2103.00020",
+            "2303.15343",
+            "2502.14786"
+          ],
+          "top5_arxiv_ids": [
+            "2311.06242",
+            "2301.12597",
+            "2303.15343",
+            "2201.12086",
+            "2204.14198"
+          ],
+          "top5_titles": [
+            "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+            "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+            "Sigmoid Loss for Language Image Pre-Training",
+            "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+            "Flamingo: a Visual Language Model for Few-Shot Learning"
+          ],
+          "best_pages": [
+            14,
+            3,
+            3,
+            7,
+            30
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "Transformer 的核心架构是什么？",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1706.03762"
+          ],
+          "top5_arxiv_ids": [
+            "2212.09748",
+            "1706.03762",
+            "1810.04805",
+            "2010.11929",
+            "2603.14482"
+          ],
+          "top5_titles": [
+            "Scalable Diffusion Models with Transformers",
+            "Attention Is All You Need",
+            "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+            "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning"
+          ],
+          "best_pages": [
+            2,
+            2,
+            3,
+            3,
+            24
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "图像生成中的扩散模型原理是什么",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2006.11239",
+            "2010.02502",
+            "2112.10752",
+            "2212.09748"
+          ],
+          "top5_arxiv_ids": [
+            "2112.10752",
+            "2209.03003",
+            "2511.16719",
+            "2006.11239",
+            "2503.20314"
+          ],
+          "top5_titles": [
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+            "SAM 3: Segment Anything with Concepts",
+            "Denoising Diffusion Probabilistic Models",
+            "WA N: OPEN AND ADVANCED LARGE-SCALE VIDEO GENERATIVE MODELS"
+          ],
+          "best_pages": [
+            1,
+            20,
+            12,
+            16,
+            14
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "如何用强化学习进行策略优化与控制？",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1707.06347",
+            "1801.01290",
+            "1312.5602"
+          ],
+          "top5_arxiv_ids": [
+            "1801.01290",
+            "2605.30280",
+            "2606.19348",
+            "1312.5602",
+            "1406.2661"
+          ],
+          "top5_titles": [
+            "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+            "Playing Atari with Deep Reinforcement Learning",
+            "Generative Adversarial Nets"
+          ],
+          "best_pages": [
+            2,
+            12,
+            33,
+            4,
+            3
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "视觉语言模型如何将图像和文本对齐？",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2103.00020",
+            "2201.12086",
+            "2301.12597",
+            "2204.14198",
+            "2303.15343"
+          ],
+          "top5_arxiv_ids": [
+            "2204.14198",
+            "2311.06242",
+            "2511.21631",
+            "2201.12086",
+            "2502.14786"
+          ],
+          "top5_titles": [
+            "Flamingo: a Visual Language Model for Few-Shot Learning",
+            "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+            "Qwen3-VL Technical Report",
+            "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+            "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features"
+          ],
+          "best_pages": [
+            37,
+            4,
+            5,
+            3,
+            1
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "大语言模型的指令微调和视觉问答能力",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2304.08485",
+            "2407.21783",
+            "2505.09388",
+            "2511.21631"
+          ],
+          "top5_arxiv_ids": [
+            "2112.10752",
+            "2304.08485",
+            "2307.15818",
+            "2410.24164",
+            "2502.14786"
+          ],
+          "top5_titles": [
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Visual Instruction Tuning",
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control",
+            "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features"
+          ],
+          "best_pages": [
+            7,
+            1,
+            16,
+            16,
+            16
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "面向机器人操作的视觉语言动作模型",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2307.15818",
+            "2406.09246",
+            "2410.24164",
+            "2605.30280"
+          ],
+          "top5_arxiv_ids": [
+            "2406.09246",
+            "2307.15818",
+            "2605.30280",
+            "2511.21631",
+            "2410.24164"
+          ],
+          "top5_titles": [
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "Qwen3-VL Technical Report",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+          ],
+          "best_pages": [
+            17,
+            3,
+            14,
+            30,
+            13
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Mask R-CNN object detection and instance segmentation",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "1703.06870",
+            "2005.12872",
+            "2304.02643"
+          ],
+          "top5_arxiv_ids": [
+            "1703.06870",
+            "2005.12872",
+            "1506.02640",
+            "1512.03385",
+            "2304.02643"
+          ],
+          "top5_titles": [
+            "Mask R-CNN",
+            "End-to-End Object Detection with Transformers",
+            "You Only Look Once: Unified, Real-Time Object Detection",
+            "Deep Residual Learning for Image Recognition",
+            "Segment Anything"
+          ],
+          "best_pages": [
+            1,
+            7,
+            9,
+            9,
+            5
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "How to pretrain bidirectional encoder representations from masked language modeling?",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "1810.04805"
+          ],
+          "top5_arxiv_ids": [
+            "2410.24164",
+            "2111.06377",
+            "2301.12597",
+            "2603.14482",
+            "1810.04805"
+          ],
+          "top5_titles": [
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control",
+            "Masked Autoencoders Are Scalable Vision Learners",
+            "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+            "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+          ],
+          "best_pages": [
+            16,
+            4,
+            4,
+            5,
+            1
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "latent diffusion model for high resolution image synthesis",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2112.10752",
+            "2212.09748"
+          ],
+          "top5_arxiv_ids": [
+            "2112.10752",
+            "2607.19064",
+            "2006.11239",
+            "2304.08485",
+            "2603.14482"
+          ],
+          "top5_titles": [
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+            "Denoising Diffusion Probabilistic Models",
+            "Visual Instruction Tuning",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning"
+          ],
+          "best_pages": [
+            1,
+            53,
+            8,
+            12,
+            30
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "large multimodal model with vision encoder and LLM for visual reasoning",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2304.08485",
+            "2301.12597",
+            "2204.14198"
+          ],
+          "top5_arxiv_ids": [
+            "2511.21631",
+            "2406.09246",
+            "2502.14786",
+            "2204.14198",
+            "2506.09985"
+          ],
+          "top5_titles": [
+            "Qwen3-VL Technical Report",
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+            "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+            "Flamingo: a Visual Language Model for Few-Shot Learning",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+          ],
+          "best_pages": [
+            4,
+            3,
+            5,
+            4,
+            20
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "视觉自监督特征学习方法",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2304.07193",
+            "2111.06377",
+            "2508.10104"
+          ],
+          "top5_arxiv_ids": [
+            "2304.07193",
+            "2508.10104",
+            "2506.09985",
+            "2603.14482",
+            "2311.06242"
+          ],
+          "top5_titles": [
+            "DINOv2: Learning Robust Visual Features without Supervision",
+            "DINOv3",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+            "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks"
+          ],
+          "best_pages": [
+            2,
+            9,
+            24,
+            26,
+            2
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "视觉生成模型中的流匹配与扩散采样加速",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2210.02747",
+            "2209.03003",
+            "2010.02502"
+          ],
+          "top5_arxiv_ids": [
+            "2210.02747",
+            "2010.02502",
+            "2112.10752",
+            "2209.03003",
+            "2410.24164"
+          ],
+          "top5_titles": [
+            "FLOW MATCHING FOR GENERATIVE MODELING",
+            "DENOISING DIFFUSION IMPLICIT MODELS",
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+          ],
+          "best_pages": [
+            8,
+            9,
+            1,
+            3,
+            16
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "基于人类反馈或推理强化学习的大模型训练方法",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2501.12948",
+            "2407.21783",
+            "2505.09388",
+            "2303.08774"
+          ],
+          "top5_arxiv_ids": [
+            "2407.21783",
+            "2505.09388",
+            "2303.08774",
+            "2606.19348",
+            "2501.12948"
+          ],
+          "top5_titles": [
+            "The Llama 3 Herd of Models",
+            "Qwen3 Technical Report",
+            "GPT-4 Technical Report",
+            "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+            "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+          ],
+          "best_pages": [
+            43,
+            12,
+            42,
+            29,
+            38
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "视频预测世界模型与机器人规划",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2506.09985",
+            "1803.10122",
+            "2603.14482"
+          ],
+          "top5_arxiv_ids": [
+            "2605.30280",
+            "1803.10122",
+            "2506.09985",
+            "2307.15818",
+            "2406.09246"
+          ],
+          "top5_titles": [
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "World Models",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA"
+          ],
+          "best_pages": [
+            14,
+            8,
+            28,
+            19,
+            16
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        }
+      ]
+    },
+    "hybrid": {
+      "top1_hits": 14,
+      "top5_hits": 20,
+      "total": 20,
+      "top1_accuracy": 0.7,
+      "top5_hit_rate": 1.0,
+      "en": {
+        "n": 10,
+        "top1_hits": 7,
+        "top5_hits": 10
+      },
+      "zh": {
+        "n": 10,
+        "top1_hits": 7,
+        "top5_hits": 10
+      },
+      "queries": [
+        {
+          "query": "What is the core architecture of the Transformer?",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1706.03762"
+          ],
+          "top5_arxiv_ids": [
+            "1706.03762",
+            "1810.04805",
+            "2005.12872",
+            "2010.11929",
+            "2503.20314"
+          ],
+          "top5_titles": [
+            "Attention Is All You Need",
+            "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+            "End-to-End Object Detection with Transformers",
+            "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+            "WA N: OPEN AND ADVANCED LARGE-SCALE VIDEO GENERATIVE MODELS"
+          ],
+          "best_pages": [
+            3,
+            3,
+            6,
+            3,
+            3
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "How does denoising diffusion probabilistic modeling generate data?",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2006.11239",
+            "2010.02502",
+            "2112.10752"
+          ],
+          "top5_arxiv_ids": [
+            "2010.02502",
+            "2006.11239",
+            "2209.03003",
+            "2212.09748",
+            "2210.02747"
+          ],
+          "top5_titles": [
+            "DENOISING DIFFUSION IMPLICIT MODELS",
+            "Denoising Diffusion Probabilistic Models",
+            "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+            "Scalable Diffusion Models with Transformers",
+            "FLOW MATCHING FOR GENERATIVE MODELING"
+          ],
+          "best_pages": [
+            5,
+            1,
+            33,
+            3,
+            12
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Vision-Language-Action models for robotic control",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2307.15818",
+            "2406.09246",
+            "2410.24164",
+            "2605.30280"
+          ],
+          "top5_arxiv_ids": [
+            "2307.15818",
+            "2406.09246",
+            "2506.09985",
+            "2605.30280",
+            "2410.24164"
+          ],
+          "top5_titles": [
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+          ],
+          "best_pages": [
+            3,
+            17,
+            22,
+            28,
+            14
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Dense passage retrieval for open-domain question answering",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2004.04906",
+            "2005.11401"
+          ],
+          "top5_arxiv_ids": [
+            "2004.04906",
+            "2005.11401",
+            "2005.14165",
+            "2501.12948",
+            "2301.12597"
+          ],
+          "top5_titles": [
+            "Dense Passage Retrieval for Open-Domain Question Answering",
+            "Knowledge-Intensive NLP Tasks",
+            "Language Models are Few-Shot Learners",
+            "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+            "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models"
+          ],
+          "best_pages": [
+            1,
+            12,
+            13,
+            33,
+            7
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Proximal policy optimization and actor-critic reinforcement learning",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1707.06347",
+            "1801.01290",
+            "1312.5602"
+          ],
+          "top5_arxiv_ids": [
+            "2501.12948",
+            "1801.01290",
+            "1707.06347",
+            "2606.19348",
+            "2605.30280"
+          ],
+          "top5_titles": [
+            "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+            "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+            "Proximal Policy Optimization Algorithms",
+            "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"
+          ],
+          "best_pages": [
+            2,
+            3,
+            1,
+            5,
+            14
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "Contrastive language-image pre-training zero-shot image recognition",
+          "lang": "en",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2103.00020",
+            "2303.15343",
+            "2502.14786"
+          ],
+          "top5_arxiv_ids": [
+            "2311.06242",
+            "2301.12597",
+            "2303.15343",
+            "2201.12086",
+            "2103.00020"
+          ],
+          "top5_titles": [
+            "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+            "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+            "Sigmoid Loss for Language Image Pre-Training",
+            "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+            "Learning Transferable Visual Models From Natural Language Supervision"
+          ],
+          "best_pages": [
+            14,
+            3,
+            2,
+            3,
+            1
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "Transformer 的核心架构是什么？",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1706.03762"
+          ],
+          "top5_arxiv_ids": [
+            "2010.11929",
+            "1706.03762",
+            "2603.14482",
+            "2005.12872",
+            "2212.09748"
+          ],
+          "top5_titles": [
+            "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+            "Attention Is All You Need",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+            "End-to-End Object Detection with Transformers",
+            "Scalable Diffusion Models with Transformers"
+          ],
+          "best_pages": [
+            3,
+            2,
+            24,
+            22,
+            4
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "图像生成中的扩散模型原理是什么",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2006.11239",
+            "2010.02502",
+            "2112.10752",
+            "2212.09748"
+          ],
+          "top5_arxiv_ids": [
+            "2112.10752",
+            "2209.03003",
+            "2511.16719",
+            "2006.11239",
+            "2503.20314"
+          ],
+          "top5_titles": [
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+            "SAM 3: Segment Anything with Concepts",
+            "Denoising Diffusion Probabilistic Models",
+            "WA N: OPEN AND ADVANCED LARGE-SCALE VIDEO GENERATIVE MODELS"
+          ],
+          "best_pages": [
+            1,
+            20,
+            12,
+            16,
+            14
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "如何用强化学习进行策略优化与控制？",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "1707.06347",
+            "1801.01290",
+            "1312.5602"
+          ],
+          "top5_arxiv_ids": [
+            "1801.01290",
+            "2605.30280",
+            "2606.19348",
+            "1312.5602",
+            "1406.2661"
+          ],
+          "top5_titles": [
+            "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+            "Playing Atari with Deep Reinforcement Learning",
+            "Generative Adversarial Nets"
+          ],
+          "best_pages": [
+            2,
+            12,
+            33,
+            4,
+            3
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "视觉语言模型如何将图像和文本对齐？",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2103.00020",
+            "2201.12086",
+            "2301.12597",
+            "2204.14198",
+            "2303.15343"
+          ],
+          "top5_arxiv_ids": [
+            "2204.14198",
+            "2311.06242",
+            "2511.21631",
+            "2201.12086",
+            "2502.14786"
+          ],
+          "top5_titles": [
+            "Flamingo: a Visual Language Model for Few-Shot Learning",
+            "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+            "Qwen3-VL Technical Report",
+            "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+            "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features"
+          ],
+          "best_pages": [
+            37,
+            4,
+            5,
+            3,
+            1
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "大语言模型的指令微调和视觉问答能力",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2304.08485",
+            "2407.21783",
+            "2505.09388",
+            "2511.21631"
+          ],
+          "top5_arxiv_ids": [
+            "2112.10752",
+            "2304.08485",
+            "2307.15818",
+            "2410.24164",
+            "2502.14786"
+          ],
+          "top5_titles": [
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Visual Instruction Tuning",
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control",
+            "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features"
+          ],
+          "best_pages": [
+            7,
+            1,
+            16,
+            16,
+            16
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "面向机器人操作的视觉语言动作模型",
+          "lang": "zh",
+          "split": "primary",
+          "gold_arxiv_ids": [
+            "2307.15818",
+            "2406.09246",
+            "2410.24164",
+            "2605.30280"
+          ],
+          "top5_arxiv_ids": [
+            "2406.09246",
+            "2307.15818",
+            "2605.30280",
+            "2511.21631",
+            "2410.24164"
+          ],
+          "top5_titles": [
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "Qwen3-VL Technical Report",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+          ],
+          "best_pages": [
+            17,
+            3,
+            14,
+            30,
+            13
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "Mask R-CNN object detection and instance segmentation",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "1703.06870",
+            "2005.12872",
+            "2304.02643"
+          ],
+          "top5_arxiv_ids": [
+            "1703.06870",
+            "1512.03385",
+            "2005.12872",
+            "2311.06242",
+            "1506.02640"
+          ],
+          "top5_titles": [
+            "Mask R-CNN",
+            "Deep Residual Learning for Image Recognition",
+            "End-to-End Object Detection with Transformers",
+            "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+            "You Only Look Once: Unified, Real-Time Object Detection"
+          ],
+          "best_pages": [
+            1,
+            9,
+            17,
+            12,
+            9
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "How to pretrain bidirectional encoder representations from masked language modeling?",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "1810.04805"
+          ],
+          "top5_arxiv_ids": [
+            "1810.04805",
+            "2603.14482",
+            "2201.12086",
+            "2103.00020",
+            "2111.06377"
+          ],
+          "top5_titles": [
+            "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+            "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+            "Learning Transferable Visual Models From Natural Language Supervision",
+            "Masked Autoencoders Are Scalable Vision Learners"
+          ],
+          "best_pages": [
+            1,
+            6,
+            2,
+            5,
+            4
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "latent diffusion model for high resolution image synthesis",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2112.10752",
+            "2212.09748"
+          ],
+          "top5_arxiv_ids": [
+            "2607.19064",
+            "2112.10752",
+            "2304.08485",
+            "2603.14482",
+            "2212.09748"
+          ],
+          "top5_titles": [
+            "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Visual Instruction Tuning",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+            "Scalable Diffusion Models with Transformers"
+          ],
+          "best_pages": [
+            53,
+            1,
+            12,
+            30,
+            4
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        },
+        {
+          "query": "large multimodal model with vision encoder and LLM for visual reasoning",
+          "lang": "en",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2304.08485",
+            "2301.12597",
+            "2204.14198"
+          ],
+          "top5_arxiv_ids": [
+            "2304.08485",
+            "2511.21631",
+            "2506.09985",
+            "2406.09246",
+            "2204.14198"
+          ],
+          "top5_titles": [
+            "Visual Instruction Tuning",
+            "Qwen3-VL Technical Report",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+            "Flamingo: a Visual Language Model for Few-Shot Learning"
+          ],
+          "best_pages": [
+            1,
+            3,
+            20,
+            3,
+            4
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "视觉自监督特征学习方法",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2304.07193",
+            "2111.06377",
+            "2508.10104"
+          ],
+          "top5_arxiv_ids": [
+            "2304.07193",
+            "2508.10104",
+            "2506.09985",
+            "2603.14482",
+            "2311.06242"
+          ],
+          "top5_titles": [
+            "DINOv2: Learning Robust Visual Features without Supervision",
+            "DINOv3",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+            "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+            "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks"
+          ],
+          "best_pages": [
+            2,
+            9,
+            24,
+            26,
+            2
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "视觉生成模型中的流匹配与扩散采样加速",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2210.02747",
+            "2209.03003",
+            "2010.02502"
+          ],
+          "top5_arxiv_ids": [
+            "2210.02747",
+            "2010.02502",
+            "2112.10752",
+            "2209.03003",
+            "2410.24164"
+          ],
+          "top5_titles": [
+            "FLOW MATCHING FOR GENERATIVE MODELING",
+            "DENOISING DIFFUSION IMPLICIT MODELS",
+            "High-Resolution Image Synthesis with Latent Diffusion Models",
+            "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+            "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+          ],
+          "best_pages": [
+            8,
+            9,
+            1,
+            3,
+            16
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "基于人类反馈或推理强化学习的大模型训练方法",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2501.12948",
+            "2407.21783",
+            "2505.09388",
+            "2303.08774"
+          ],
+          "top5_arxiv_ids": [
+            "2407.21783",
+            "2505.09388",
+            "2303.08774",
+            "2606.19348",
+            "2501.12948"
+          ],
+          "top5_titles": [
+            "The Llama 3 Herd of Models",
+            "Qwen3 Technical Report",
+            "GPT-4 Technical Report",
+            "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+            "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+          ],
+          "best_pages": [
+            43,
+            12,
+            42,
+            29,
+            38
+          ],
+          "top1_hit": true,
+          "top5_hit": true
+        },
+        {
+          "query": "视频预测世界模型与机器人规划",
+          "lang": "zh",
+          "split": "extra",
+          "gold_arxiv_ids": [
+            "2506.09985",
+            "1803.10122",
+            "2603.14482"
+          ],
+          "top5_arxiv_ids": [
+            "2605.30280",
+            "1803.10122",
+            "2506.09985",
+            "2307.15818",
+            "2406.09246"
+          ],
+          "top5_titles": [
+            "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+            "World Models",
+            "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+            "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+            "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA"
+          ],
+          "best_pages": [
+            14,
+            8,
+            28,
+            19,
+            16
+          ],
+          "top1_hit": false,
+          "top5_hit": true
+        }
+      ]
+    }
+  },
+  "semantic_search_20_hybrid": {
+    "top1_hits": 14,
+    "top5_hits": 20,
+    "total": 20,
+    "top1_accuracy": 0.7,
+    "top5_hit_rate": 1.0,
+    "en": {
+      "n": 10,
+      "top1_hits": 7,
+      "top5_hits": 10
+    },
+    "zh": {
+      "n": 10,
+      "top1_hits": 7,
+      "top5_hits": 10
+    },
+    "queries": [
+      {
+        "query": "What is the core architecture of the Transformer?",
+        "lang": "en",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "1706.03762"
+        ],
+        "top5_arxiv_ids": [
+          "1706.03762",
+          "1810.04805",
+          "2005.12872",
+          "2010.11929",
+          "2503.20314"
+        ],
+        "top5_titles": [
+          "Attention Is All You Need",
+          "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "End-to-End Object Detection with Transformers",
+          "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+          "WA N: OPEN AND ADVANCED LARGE-SCALE VIDEO GENERATIVE MODELS"
+        ],
+        "best_pages": [
+          3,
+          3,
+          6,
+          3,
+          3
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "How does denoising diffusion probabilistic modeling generate data?",
+        "lang": "en",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2006.11239",
+          "2010.02502",
+          "2112.10752"
+        ],
+        "top5_arxiv_ids": [
+          "2010.02502",
+          "2006.11239",
+          "2209.03003",
+          "2212.09748",
+          "2210.02747"
+        ],
+        "top5_titles": [
+          "DENOISING DIFFUSION IMPLICIT MODELS",
+          "Denoising Diffusion Probabilistic Models",
+          "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+          "Scalable Diffusion Models with Transformers",
+          "FLOW MATCHING FOR GENERATIVE MODELING"
+        ],
+        "best_pages": [
+          5,
+          1,
+          33,
+          3,
+          12
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "Vision-Language-Action models for robotic control",
+        "lang": "en",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2307.15818",
+          "2406.09246",
+          "2410.24164",
+          "2605.30280"
+        ],
+        "top5_arxiv_ids": [
+          "2307.15818",
+          "2406.09246",
+          "2506.09985",
+          "2605.30280",
+          "2410.24164"
+        ],
+        "top5_titles": [
+          "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+          "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+          "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+          "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+          "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+        ],
+        "best_pages": [
+          3,
+          17,
+          22,
+          28,
+          14
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "Dense passage retrieval for open-domain question answering",
+        "lang": "en",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2004.04906",
+          "2005.11401"
+        ],
+        "top5_arxiv_ids": [
+          "2004.04906",
+          "2005.11401",
+          "2005.14165",
+          "2501.12948",
+          "2301.12597"
+        ],
+        "top5_titles": [
+          "Dense Passage Retrieval for Open-Domain Question Answering",
+          "Knowledge-Intensive NLP Tasks",
+          "Language Models are Few-Shot Learners",
+          "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+          "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models"
+        ],
+        "best_pages": [
+          1,
+          12,
+          13,
+          33,
+          7
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "Proximal policy optimization and actor-critic reinforcement learning",
+        "lang": "en",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "1707.06347",
+          "1801.01290",
+          "1312.5602"
+        ],
+        "top5_arxiv_ids": [
+          "2501.12948",
+          "1801.01290",
+          "1707.06347",
+          "2606.19348",
+          "2605.30280"
+        ],
+        "top5_titles": [
+          "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+          "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+          "Proximal Policy Optimization Algorithms",
+          "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+          "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"
+        ],
+        "best_pages": [
+          2,
+          3,
+          1,
+          5,
+          14
+        ],
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "query": "Contrastive language-image pre-training zero-shot image recognition",
+        "lang": "en",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2103.00020",
+          "2303.15343",
+          "2502.14786"
+        ],
+        "top5_arxiv_ids": [
+          "2311.06242",
+          "2301.12597",
+          "2303.15343",
+          "2201.12086",
+          "2103.00020"
+        ],
+        "top5_titles": [
+          "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+          "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+          "Sigmoid Loss for Language Image Pre-Training",
+          "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+          "Learning Transferable Visual Models From Natural Language Supervision"
+        ],
+        "best_pages": [
+          14,
+          3,
+          2,
+          3,
+          1
+        ],
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "query": "Transformer 的核心架构是什么？",
+        "lang": "zh",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "1706.03762"
+        ],
+        "top5_arxiv_ids": [
+          "2010.11929",
+          "1706.03762",
+          "2603.14482",
+          "2005.12872",
+          "2212.09748"
+        ],
+        "top5_titles": [
+          "AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE",
+          "Attention Is All You Need",
+          "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+          "End-to-End Object Detection with Transformers",
+          "Scalable Diffusion Models with Transformers"
+        ],
+        "best_pages": [
+          3,
+          2,
+          24,
+          22,
+          4
+        ],
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "query": "图像生成中的扩散模型原理是什么",
+        "lang": "zh",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2006.11239",
+          "2010.02502",
+          "2112.10752",
+          "2212.09748"
+        ],
+        "top5_arxiv_ids": [
+          "2112.10752",
+          "2209.03003",
+          "2511.16719",
+          "2006.11239",
+          "2503.20314"
+        ],
+        "top5_titles": [
+          "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+          "SAM 3: Segment Anything with Concepts",
+          "Denoising Diffusion Probabilistic Models",
+          "WA N: OPEN AND ADVANCED LARGE-SCALE VIDEO GENERATIVE MODELS"
+        ],
+        "best_pages": [
+          1,
+          20,
+          12,
+          16,
+          14
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "如何用强化学习进行策略优化与控制？",
+        "lang": "zh",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "1707.06347",
+          "1801.01290",
+          "1312.5602"
+        ],
+        "top5_arxiv_ids": [
+          "1801.01290",
+          "2605.30280",
+          "2606.19348",
+          "1312.5602",
+          "1406.2661"
+        ],
+        "top5_titles": [
+          "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+          "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+          "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+          "Playing Atari with Deep Reinforcement Learning",
+          "Generative Adversarial Nets"
+        ],
+        "best_pages": [
+          2,
+          12,
+          33,
+          4,
+          3
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "视觉语言模型如何将图像和文本对齐？",
+        "lang": "zh",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2103.00020",
+          "2201.12086",
+          "2301.12597",
+          "2204.14198",
+          "2303.15343"
+        ],
+        "top5_arxiv_ids": [
+          "2204.14198",
+          "2311.06242",
+          "2511.21631",
+          "2201.12086",
+          "2502.14786"
+        ],
+        "top5_titles": [
+          "Flamingo: a Visual Language Model for Few-Shot Learning",
+          "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+          "Qwen3-VL Technical Report",
+          "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+          "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features"
+        ],
+        "best_pages": [
+          37,
+          4,
+          5,
+          3,
+          1
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "大语言模型的指令微调和视觉问答能力",
+        "lang": "zh",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2304.08485",
+          "2407.21783",
+          "2505.09388",
+          "2511.21631"
+        ],
+        "top5_arxiv_ids": [
+          "2112.10752",
+          "2304.08485",
+          "2307.15818",
+          "2410.24164",
+          "2502.14786"
+        ],
+        "top5_titles": [
+          "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "Visual Instruction Tuning",
+          "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+          "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control",
+          "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features"
+        ],
+        "best_pages": [
+          7,
+          1,
+          16,
+          16,
+          16
+        ],
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "query": "面向机器人操作的视觉语言动作模型",
+        "lang": "zh",
+        "split": "primary",
+        "gold_arxiv_ids": [
+          "2307.15818",
+          "2406.09246",
+          "2410.24164",
+          "2605.30280"
+        ],
+        "top5_arxiv_ids": [
+          "2406.09246",
+          "2307.15818",
+          "2605.30280",
+          "2511.21631",
+          "2410.24164"
+        ],
+        "top5_titles": [
+          "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+          "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+          "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+          "Qwen3-VL Technical Report",
+          "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+        ],
+        "best_pages": [
+          17,
+          3,
+          14,
+          30,
+          13
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "Mask R-CNN object detection and instance segmentation",
+        "lang": "en",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "1703.06870",
+          "2005.12872",
+          "2304.02643"
+        ],
+        "top5_arxiv_ids": [
+          "1703.06870",
+          "1512.03385",
+          "2005.12872",
+          "2311.06242",
+          "1506.02640"
+        ],
+        "top5_titles": [
+          "Mask R-CNN",
+          "Deep Residual Learning for Image Recognition",
+          "End-to-End Object Detection with Transformers",
+          "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+          "You Only Look Once: Unified, Real-Time Object Detection"
+        ],
+        "best_pages": [
+          1,
+          9,
+          17,
+          12,
+          9
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "How to pretrain bidirectional encoder representations from masked language modeling?",
+        "lang": "en",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "1810.04805"
+        ],
+        "top5_arxiv_ids": [
+          "1810.04805",
+          "2603.14482",
+          "2201.12086",
+          "2103.00020",
+          "2111.06377"
+        ],
+        "top5_titles": [
+          "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+          "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+          "Learning Transferable Visual Models From Natural Language Supervision",
+          "Masked Autoencoders Are Scalable Vision Learners"
+        ],
+        "best_pages": [
+          1,
+          6,
+          2,
+          5,
+          4
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "latent diffusion model for high resolution image synthesis",
+        "lang": "en",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "2112.10752",
+          "2212.09748"
+        ],
+        "top5_arxiv_ids": [
+          "2607.19064",
+          "2112.10752",
+          "2304.08485",
+          "2603.14482",
+          "2212.09748"
+        ],
+        "top5_titles": [
+          "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+          "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "Visual Instruction Tuning",
+          "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+          "Scalable Diffusion Models with Transformers"
+        ],
+        "best_pages": [
+          53,
+          1,
+          12,
+          30,
+          4
+        ],
+        "top1_hit": false,
+        "top5_hit": true
+      },
+      {
+        "query": "large multimodal model with vision encoder and LLM for visual reasoning",
+        "lang": "en",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "2304.08485",
+          "2301.12597",
+          "2204.14198"
+        ],
+        "top5_arxiv_ids": [
+          "2304.08485",
+          "2511.21631",
+          "2506.09985",
+          "2406.09246",
+          "2204.14198"
+        ],
+        "top5_titles": [
+          "Visual Instruction Tuning",
+          "Qwen3-VL Technical Report",
+          "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+          "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA",
+          "Flamingo: a Visual Language Model for Few-Shot Learning"
+        ],
+        "best_pages": [
+          1,
+          3,
+          20,
+          3,
+          4
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "视觉自监督特征学习方法",
+        "lang": "zh",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "2304.07193",
+          "2111.06377",
+          "2508.10104"
+        ],
+        "top5_arxiv_ids": [
+          "2304.07193",
+          "2508.10104",
+          "2506.09985",
+          "2603.14482",
+          "2311.06242"
+        ],
+        "top5_titles": [
+          "DINOv2: Learning Robust Visual Features without Supervision",
+          "DINOv3",
+          "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+          "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+          "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks"
+        ],
+        "best_pages": [
+          2,
+          9,
+          24,
+          26,
+          2
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "视觉生成模型中的流匹配与扩散采样加速",
+        "lang": "zh",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "2210.02747",
+          "2209.03003",
+          "2010.02502"
+        ],
+        "top5_arxiv_ids": [
+          "2210.02747",
+          "2010.02502",
+          "2112.10752",
+          "2209.03003",
+          "2410.24164"
+        ],
+        "top5_titles": [
+          "FLOW MATCHING FOR GENERATIVE MODELING",
+          "DENOISING DIFFUSION IMPLICIT MODELS",
+          "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+          "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control"
+        ],
+        "best_pages": [
+          8,
+          9,
+          1,
+          3,
+          16
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "基于人类反馈或推理强化学习的大模型训练方法",
+        "lang": "zh",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "2501.12948",
+          "2407.21783",
+          "2505.09388",
+          "2303.08774"
+        ],
+        "top5_arxiv_ids": [
+          "2407.21783",
+          "2505.09388",
+          "2303.08774",
+          "2606.19348",
+          "2501.12948"
+        ],
+        "top5_titles": [
+          "The Llama 3 Herd of Models",
+          "Qwen3 Technical Report",
+          "GPT-4 Technical Report",
+          "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+          "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning"
+        ],
+        "best_pages": [
+          43,
+          12,
+          42,
+          29,
+          38
+        ],
+        "top1_hit": true,
+        "top5_hit": true
+      },
+      {
+        "query": "视频预测世界模型与机器人规划",
+        "lang": "zh",
+        "split": "extra",
+        "gold_arxiv_ids": [
+          "2506.09985",
+          "1803.10122",
+          "2603.14482"
+        ],
+        "top5_arxiv_ids": [
+          "2605.30280",
+          "1803.10122",
+          "2506.09985",
+          "2307.15818",
+          "2406.09246"
+        ],
+        "top5_titles": [
+          "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+          "World Models",
+          "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+          "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+          "OpenVLA: An Open-Source Vision-Language-Action Model OpenVLA"
+        ],
+        "best_pages": [
+          14,
+          8,
+          28,
+          19,
+          16
+        ],
+        "top1_hit": false,
+        "top5_hit": true
+      }
+    ]
+  }
+}

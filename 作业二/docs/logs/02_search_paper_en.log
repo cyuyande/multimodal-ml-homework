@@ -1,0 +1,26 @@
+$ python main.py search_paper What is the core architecture of the Transformer? --top-k 2
+Query: "What is the core architecture of the Transformer?"
+Index scope: 50 papers (11499 chunks) | Mode: hybrid (dense + BM25 RRF) | Top-2 results:
+
+[1] Attention Is All You Need
+    File   : data/papers_raw/Attention_Is_All_You_Need_1706.03762.pdf
+    Match  : page 3  |  cosine sim = 0.6510  |  RRF = 0.01561
+    Snippet: Figure 1: The Transformer - model architecture. The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left and right halves of Figure 1, respectively...
+
+[2] BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+    File   : data/papers_raw/BERT_Pre-training_of_Deep_Bidirectional_Transformers_for_Language_Unders_1810.04805.pdf
+    Match  : page 3  |  cosine sim = 0.6673  |  RRF = 0.01495
+    Snippet: is a multi-layer bidirectional Transformer en- coder based on the original implementation de- scribed in Vaswani et al. (2017) and released in the tensor2tensor library.1 Because the use of Transformers has become common and our im- plementation is almost iden...
+$ python main.py search_paper Denoising diffusion probabilistic models for image synthesis --top-k 2
+Query: "Denoising diffusion probabilistic models for image synthesis"
+Index scope: 50 papers (11499 chunks) | Mode: hybrid (dense + BM25 RRF) | Top-2 results:
+
+[1] Denoising Diffusion Probabilistic Models
+    File   : data/papers_raw/Denoising_Diffusion_Probabilistic_Models_2006.11239.pdf
+    Match  : page 1  |  cosine sim = 0.7239  |  RRF = 0.01639
+    Snippet: Denoising Diffusion Probabilistic Models Jonathan Ho UC Berkeley jonathanho@berkeley.edu Ajay Jain UC Berkeley ajayj@berkeley.edu Pieter Abbeel UC Berkeley pabbeel@cs.berkeley.edu Abstract We present high quality image synthesis results using diffusion probabi...
+
+[2] High-Resolution Image Synthesis with Latent Diffusion Models
+    File   : data/papers_raw/High-Resolution_Image_Synthesis_with_Latent_Diffusion_Models_2112.10752.pdf
+    Match  : page 1  |  cosine sim = 0.7093  |  RRF = 0.01584
+    Snippet: High-Resolution Image Synthesis with Latent Diffusion Models Robin Rombach1 * Andreas Blattmann1 ∗ Dominik Lorenz1 Patrick Esser Bj¨orn Ommer1 1Ludwig Maximilian University of Munich & IWR, Heidelberg University, Germany Runway ML https://github.com/CompVis/la...

@@ -1,0 +1,17 @@
+$ python main.py search_paper Transformer 的核心架构是什么？ --top-k 2
+Query: "Transformer 的核心架构是什么？"
+Index scope: 50 papers (11499 chunks) | Mode: hybrid (dense + BM25 RRF) | Top-2 results:
+
+[1] AN IMAGE IS WORTH 16X16 WORDS: TRANSFORMERS FOR IMAGE RECOGNITION AT SCALE
+    File   : data/papers_raw/An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Scal_2010.11929.pdf
+    Match  : page 3  |  cosine sim = 0.6734  |  RRF = 0.01562
+    Snippet: of the Transformer encoder was inspired by Vaswani et al. (2017). 3 METHOD In model design we follow the original Transformer (Vaswani et al., 2017) as closely as possible. An advantage of this intentionally simple setup is that scalable NLP Transformer archit...
+
+[2] Attention Is All You Need
+    File   : data/papers_raw/Attention_Is_All_You_Need_1706.03762.pdf
+    Match  : page 2  |  cosine sim = 0.6966  |  RRF = 0.01519
+    Snippet: ge, however, the Transformer is the first transduction model relying entirely on self-attention to compute representations of its input and output without using sequence- aligned RNNs or convolution. In the following sections, we will describe the Transformer,...
+$ python main.py search_paper 强化学习中的策略优化算法 --files-only --top-k 3
+data/papers_raw/Playing_Atari_with_Deep_Reinforcement_Learning_1312.5602.pdf
+data/papers_raw/Soft_Actor-Critic_Off-Policy_Maximum_Entropy_Deep_Reinforcement_Learning_1801.01290.pdf
+data/papers_raw/Proximal_Policy_Optimization_Algorithms_1707.06347.pdf

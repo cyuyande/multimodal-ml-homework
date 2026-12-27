@@ -1,0 +1,176 @@
+{
+  "people_playing_frisbee": {
+    "query": "a group of people playing frisbee",
+    "results": [
+      {
+        "rank": 1,
+        "filename": "000000000149.jpg",
+        "source": "data/images_coco128/000000000149.jpg",
+        "similarity": 0.3182
+      },
+      {
+        "rank": 2,
+        "filename": "000000000625.jpg",
+        "source": "data/images_coco128/000000000625.jpg",
+        "similarity": 0.2948
+      },
+      {
+        "rank": 3,
+        "filename": "000000000322.jpg",
+        "source": "data/images_coco128/000000000322.jpg",
+        "similarity": 0.293
+      },
+      {
+        "rank": 4,
+        "filename": "000000000589.jpg",
+        "source": "data/images_coco128/000000000589.jpg",
+        "similarity": 0.2881
+      }
+    ]
+  },
+  "pizza_food": {
+    "query": "pizza with toppings on a table",
+    "results": [
+      {
+        "rank": 1,
+        "filename": "000000000194.jpg",
+        "source": "data/images_coco128/000000000194.jpg",
+        "similarity": 0.2727
+      },
+      {
+        "rank": 2,
+        "filename": "000000000397.jpg",
+        "source": "data/images_coco128/000000000397.jpg",
+        "similarity": 0.2677
+      },
+      {
+        "rank": 3,
+        "filename": "000000000450.jpg",
+        "source": "data/images_coco128/000000000450.jpg",
+        "similarity": 0.2661
+      },
+      {
+        "rank": 4,
+        "filename": "000000000110.jpg",
+        "source": "data/images_coco128/000000000110.jpg",
+        "similarity": 0.2636
+      }
+    ]
+  },
+  "giraffes_field": {
+    "query": "giraffes standing in a field",
+    "results": [
+      {
+        "rank": 1,
+        "filename": "000000000025.jpg",
+        "source": "data/images_coco128/000000000025.jpg",
+        "similarity": 0.2896
+      },
+      {
+        "rank": 2,
+        "filename": "000000000072.jpg",
+        "source": "data/images_coco128/000000000072.jpg",
+        "similarity": 0.2812
+      },
+      {
+        "rank": 3,
+        "filename": "000000000144.jpg",
+        "source": "data/images_coco128/000000000144.jpg",
+        "similarity": 0.2631
+      },
+      {
+        "rank": 4,
+        "filename": "000000000154.jpg",
+        "source": "data/images_coco128/000000000154.jpg",
+        "similarity": 0.2542
+      }
+    ]
+  },
+  "bathroom_sink": {
+    "query": "a bathroom with a sink and mirror",
+    "results": [
+      {
+        "rank": 1,
+        "filename": "000000000560.jpg",
+        "source": "data/images_coco128/000000000560.jpg",
+        "similarity": 0.2939
+      },
+      {
+        "rank": 2,
+        "filename": "000000000590.jpg",
+        "source": "data/images_coco128/000000000590.jpg",
+        "similarity": 0.2713
+      },
+      {
+        "rank": 3,
+        "filename": "000000000636.jpg",
+        "source": "data/images_coco128/000000000636.jpg",
+        "similarity": 0.2572
+      },
+      {
+        "rank": 4,
+        "filename": "000000000208.jpg",
+        "source": "data/images_coco128/000000000208.jpg",
+        "similarity": 0.2441
+      }
+    ]
+  },
+  "baseball_player": {
+    "query": "a baseball player holding a bat",
+    "results": [
+      {
+        "rank": 1,
+        "filename": "000000000589.jpg",
+        "source": "data/images_coco128/000000000589.jpg",
+        "similarity": 0.2703
+      },
+      {
+        "rank": 2,
+        "filename": "000000000192.jpg",
+        "source": "data/images_coco128/000000000192.jpg",
+        "similarity": 0.2628
+      },
+      {
+        "rank": 3,
+        "filename": "000000000544.jpg",
+        "source": "data/images_coco128/000000000544.jpg",
+        "similarity": 0.2594
+      },
+      {
+        "rank": 4,
+        "filename": "000000000488.jpg",
+        "source": "data/images_coco128/000000000488.jpg",
+        "similarity": 0.2513
+      }
+    ]
+  },
+  "train_tracks": {
+    "query": "a train on railway tracks",
+    "results": [
+      {
+        "rank": 1,
+        "filename": "000000000349.jpg",
+        "source": "data/images_coco128/000000000349.jpg",
+        "similarity": 0.3016
+      },
+      {
+        "rank": 2,
+        "filename": "000000000151.jpg",
+        "source": "data/images_coco128/000000000151.jpg",
+        "similarity": 0.2585
+      },
+      {
+        "rank": 3,
+        "filename": "000000000071.jpg",
+        "source": "data/images_coco128/000000000071.jpg",
+        "similarity": 0.2547
+      },
+      {
+        "rank": 4,
+        "filename": "000000000064.jpg",
+        "source": "data/images_coco128/000000000064.jpg",
+        "similarity": 0.2256
+      }
+    ]
+  }
+}

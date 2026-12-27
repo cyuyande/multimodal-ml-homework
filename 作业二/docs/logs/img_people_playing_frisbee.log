@@ -1,0 +1,7 @@
+$ python main.py search_image a group of people playing frisbee --top-k 4 --save-grid docs/figures/img_search_people_playing_frisbee.png
+Image query: "a group of people playing frisbee"  (indexed images: 128, top-4)
+  [1] similarity=0.3182  data/images_coco128/000000000149.jpg
+  [2] similarity=0.2948  data/images_coco128/000000000625.jpg
+  [3] similarity=0.2930  data/images_coco128/000000000322.jpg
+  [4] similarity=0.2881  data/images_coco128/000000000589.jpg
+[search_image] Saved result grid image to: docs/figures/img_search_people_playing_frisbee.png

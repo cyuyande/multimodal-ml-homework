@@ -1,0 +1,7 @@
+$ python main.py search_image a bathroom with a sink and mirror --top-k 4 --save-grid docs/figures/img_search_bathroom_sink.png
+Image query: "a bathroom with a sink and mirror"  (indexed images: 128, top-4)
+  [1] similarity=0.2939  data/images_coco128/000000000560.jpg
+  [2] similarity=0.2713  data/images_coco128/000000000590.jpg
+  [3] similarity=0.2572  data/images_coco128/000000000636.jpg
+  [4] similarity=0.2441  data/images_coco128/000000000208.jpg
+[search_image] Saved result grid image to: docs/figures/img_search_bathroom_sink.png

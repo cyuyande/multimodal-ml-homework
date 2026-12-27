@@ -1,0 +1,34 @@
+$ ls -1 data/demo_messy
+CV
+Embodied
+Generative
+Multimodal
+NLP
+RL
+$ python scripts/verify_organize.py --root data/demo_messy --ground-truth docs/logs/demo_messy_groundtruth.json
+paper_01.pdf  gold=Generative  -> moved_to=Generative  [OK]
+paper_02.pdf  gold=NLP         -> moved_to=NLP         [OK]
+paper_03.pdf  gold=RL          -> moved_to=RL          [OK]
+paper_04.pdf  gold=Embodied    -> moved_to=Embodied    [OK]
+paper_05.pdf  gold=Generative  -> moved_to=Generative  [OK]
+paper_06.pdf  gold=Multimodal  -> moved_to=Multimodal  [OK]
+paper_07.pdf  gold=RL          -> moved_to=RL          [OK]
+paper_08.pdf  gold=Multimodal  -> moved_to=Multimodal  [OK]
+paper_09.pdf  gold=Generative  -> moved_to=Generative  [OK]
+paper_10.pdf  gold=RL          -> moved_to=RL          [OK]
+paper_11.pdf  gold=CV          -> moved_to=CV          [OK]
+paper_12.pdf  gold=Generative  -> moved_to=Generative  [OK]
+paper_13.pdf  gold=Embodied    -> moved_to=Embodied    [OK]
+paper_14.pdf  gold=NLP         -> moved_to=NLP         [OK]
+paper_15.pdf  gold=Multimodal  -> moved_to=Multimodal  [OK]
+paper_16.pdf  gold=CV          -> moved_to=CV          [OK]
+paper_17.pdf  gold=Embodied    -> moved_to=Embodied    [OK]
+paper_18.pdf  gold=NLP         -> moved_to=NLP         [OK]
+paper_19.pdf  gold=RL          -> moved_to=Embodied    [MISS]
+paper_20.pdf  gold=NLP         -> moved_to=NLP         [OK]
+paper_21.pdf  gold=Multimodal  -> moved_to=Multimodal  [OK]
+paper_22.pdf  gold=CV          -> moved_to=CV          [OK]
+paper_23.pdf  gold=CV          -> moved_to=CV          [OK]
+paper_24.pdf  gold=Embodied    -> moved_to=Embodied    [OK]
+
+Accuracy: 23/24 = 95.83%

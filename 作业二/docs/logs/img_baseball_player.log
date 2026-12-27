@@ -1,0 +1,7 @@
+$ python main.py search_image a baseball player holding a bat --top-k 4 --save-grid docs/figures/img_search_baseball_player.png
+Image query: "a baseball player holding a bat"  (indexed images: 128, top-4)
+  [1] similarity=0.2703  data/images_coco128/000000000589.jpg
+  [2] similarity=0.2628  data/images_coco128/000000000192.jpg
+  [3] similarity=0.2594  data/images_coco128/000000000544.jpg
+  [4] similarity=0.2513  data/images_coco128/000000000488.jpg
+[search_image] Saved result grid image to: docs/figures/img_search_baseball_player.png

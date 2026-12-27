@@ -1,0 +1,51 @@
+﻿filename,annotation_cls,proposed_label,clip_top1,clip_margin,clip_given_rank,clip_proposed_rank,group_support_ratio
+n01498041_7801.JPEG,"Ibizan hound, Ibizan Podenco",stingray,stingray,0.106705,51,1,0.8
+n01753488_6703.JPEG,"Newfoundland, Newfoundland dog","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",0.180765,95,1,0.5
+n01753488_7741.JPEG,"Ibizan hound, Ibizan Podenco","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus","horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",0.18173,72,1,0.5
+n01773157_1520.JPEG,"container ship, containership, container vessel","black and gold garden spider, Argiope aurantia","black and gold garden spider, Argiope aurantia",0.138769,26,1,0.8
+n01774384_3946.JPEG,"scale, weighing machine","black widow, Latrodectus mactans","black widow, Latrodectus mactans",0.140755,29,1,0.8
+n01796340_20055.JPEG,"container ship, containership, container vessel",ptarmigan,ptarmigan,0.167289,25,1,0.8
+n01818515_8964.JPEG,"harvestman, daddy longlegs, Phalangium opilio",macaw,macaw,0.17134,85,1,0.8
+n01843383_6585.JPEG,ptarmigan,toucan,toucan,0.203036,88,1,0.8
+n02105641_12123.JPEG,"European fire salamander, Salamandra salamandra","Old English sheepdog, bobtail","Old English sheepdog, bobtail",0.231674,96,1,0.8
+n02106030_7554.JPEG,stingray,collie,collie,0.19845,95,1,0.75
+n02111277_6971.JPEG,"organ, pipe organ","Newfoundland, Newfoundland dog","Newfoundland, Newfoundland dog",0.213256,92,1,0.8
+n02112137_18078.JPEG,"black and gold garden spider, Argiope aurantia","chow, chow chow","chow, chow chow",0.205163,91,1,0.75
+n02167151_11226.JPEG,barn,"ground beetle, carabid beetle","ground beetle, carabid beetle",0.146251,47,1,0.8
+n02328150_15419.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore","Angora, Angora rabbit","Angora, Angora rabbit",0.122338,9,1,0.8
+n02397096_923.JPEG,"container ship, containership, container vessel",warthog,warthog,0.104129,50,1,0.8
+n02486261_7715.JPEG,"parachute, chute","patas, hussar monkey, Erythrocebus patas","patas, hussar monkey, Erythrocebus patas",0.134139,31,1,0.75
+n02490219_6536.JPEG,"ground beetle, carabid beetle",marmoset,marmoset,0.22335,92,1,0.8
+n02497673_3518.JPEG,Blenheim spaniel,"Madagascar cat, ring-tailed lemur, Lemur catta","Madagascar cat, ring-tailed lemur, Lemur catta",0.204726,90,1,0.8
+n02951358_11450.JPEG,marmoset,canoe,canoe,0.221648,97,1,0.8
+n02965783_3501.JPEG,"black widow, Latrodectus mactans",car mirror,car mirror,0.127224,53,1,0.8
+n03095699_26813.JPEG,"chiton, coat-of-mail shell, sea cradle, polyplacophore","container ship, containership, container vessel","container ship, containership, container vessel",0.11603,6,1,0.8
+n03208938_5977.JPEG,castle,"disk brake, disc brake","disk brake, disc brake",0.185177,85,1,0.8
+n03218198_598.JPEG,"container ship, containership, container vessel","dogsled, dog sled, dog sleigh","dogsled, dog sled, dog sleigh",0.140506,66,1,0.8
+n03325584_10680.JPEG,ptarmigan,"feather boa, boa","feather boa, boa",0.121856,72,1,0.8
+n03444034_5021.JPEG,stingray,go-kart,go-kart,0.146735,66,1,0.6
+n03444034_8415.JPEG,"Ibizan hound, Ibizan Podenco",go-kart,go-kart,0.128952,41,1,0.6
+n03633091_5578.JPEG,"Angora, Angora rabbit",ladle,ladle,0.182087,81,1,0.6667
+n03759954_18744.JPEG,"English springer, English springer spaniel","microphone, mike","jackfruit, jak, jack",0.123759,93,3,0.8
+n03763968_12741.JPEG,"black and gold garden spider, Argiope aurantia",military uniform,military uniform,0.181884,97,1,0.8
+n03854065_64701.JPEG,wok,"organ, pipe organ","organ, pipe organ",0.204476,93,1,0.8
+n03930630_19004.JPEG,"Old English sheepdog, bobtail","pickup, pickup truck","pickup, pickup truck",0.104338,17,1,0.8
+n04141076_42138.JPEG,Blenheim spaniel,"sax, saxophone","sax, saxophone",0.128971,59,1,0.6
+n04141076_42764.JPEG,ptarmigan,"sax, saxophone","sax, saxophone",0.129509,83,1,0.6
+n04200800_13215.JPEG,"black and gold garden spider, Argiope aurantia","shoe shop, shoe-shop, shoe store","shoe shop, shoe-shop, shoe store",0.135559,88,1,0.8
+n04201297_5915.JPEG,"amphibian, amphibious vehicle",shoji,shoji,0.104063,62,1,0.6
+n04201297_759.JPEG,warthog,shoji,shoji,0.142188,92,1,0.6
+n04344873_14045.JPEG,"siamang, Hylobates syndactylus, Symphalangus syndactylus","studio couch, day bed","studio couch, day bed",0.152673,75,1,0.8
+n04371774_5827.JPEG,"English springer, English springer spaniel",swing,swing,0.119864,86,1,0.75
+n04372370_15845.JPEG,"ground beetle, carabid beetle","switch, electric switch, electrical switch","switch, electric switch, electrical switch",0.08869,51,1,0.75
+n04398044_6461.JPEG,"black widow, Latrodectus mactans",teapot,teapot,0.146594,71,1,0.8
+n04493381_7677.JPEG,"black and gold garden spider, Argiope aurantia","tub, vat","tub, vat",0.152426,86,1,0.8
+n04505470_1694.JPEG,"black and gold garden spider, Argiope aurantia",typewriter keyboard,typewriter keyboard,0.155031,93,1,0.75
+n04548362_37677.JPEG,bolete,"wallet, billfold, notecase, pocketbook","wallet, billfold, notecase, pocketbook",0.142044,56,1,0.8
+n04596742_11751.JPEG,"harvestman, daddy longlegs, Phalangium opilio",wok,wok,0.102671,20,1,0.75
+n07584110_3022.JPEG,"black and gold garden spider, Argiope aurantia",consomme,consomme,0.126685,35,1,0.6
+n07584110_7415.JPEG,"container ship, containership, container vessel",consomme,consomme,0.101152,23,1,0.6
+n07753275_1559.JPEG,swing,"pineapple, ananas","pineapple, ananas",0.136882,60,1,0.8
+n07754684_18594.JPEG,"container ship, containership, container vessel","jackfruit, jak, jack","jackfruit, jak, jack",0.106388,31,1,0.6
+n07754684_33567.JPEG,"European fire salamander, Salamandra salamandra","jackfruit, jak, jack","jackfruit, jak, jack",0.211964,88,1,0.6
+n07880968_6174.JPEG,"black and gold garden spider, Argiope aurantia",burrito,burrito,0.18213,96,1,0.8

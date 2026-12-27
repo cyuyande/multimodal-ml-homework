@@ -1,0 +1,7 @@
+$ python main.py search_image a train on railway tracks --top-k 4 --save-grid docs/figures/img_search_train_tracks.png
+Image query: "a train on railway tracks"  (indexed images: 128, top-4)
+  [1] similarity=0.3016  data/images_coco128/000000000349.jpg
+  [2] similarity=0.2585  data/images_coco128/000000000151.jpg
+  [3] similarity=0.2547  data/images_coco128/000000000071.jpg
+  [4] similarity=0.2256  data/images_coco128/000000000064.jpg
+[search_image] Saved result grid image to: docs/figures/img_search_train_tracks.png
